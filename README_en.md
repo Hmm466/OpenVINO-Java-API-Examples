@@ -75,6 +75,7 @@ The [OpenVINO-Java-API-Examples](https://github.com/Hmm466/OpenVINO-Java-API-Exa
 |---|---------------|-------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1 | HelloOpenVINO | Print OpenVINO version information to verify that OpenVINO can be loaded successfully. | |
 | 2 | YoloV8 | Perform seg/pose/cls inference using the YoloV8 model. | |
+| 3 | USquareNetTest        | Use the USquareNetTest model for image matting            |             [USquareNetTest.java](src/main/java/org/openvino/java/examples/selfie_segmentation/USquareNetTest.java)                                                                                          |
 
 ## 🔃 Changelog
 

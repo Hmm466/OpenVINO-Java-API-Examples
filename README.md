@@ -67,6 +67,7 @@ public class OpenVINOTest {
 |---|---------------|-------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1 | HelloOpenVINO | 打印OpenVINO的版本信息，验证OpenVINO 是否能够正常加载 |  [OpenVINOTest.java](src/main/java/org/openvino/java/examples/OpenVINOTest.java)                                                                                                     |
 | 2 | YoloV8        | 使用YoloV8模型进行seg/pose/cls 推理         |              [YoloV8Test.java](src/main/java/org/openvino/java/examples/yolo/YoloV8Test.java)                                                                                           |
+| 3 | USquareNetTest        | 使用USquareNetTest模型进行进行抠图            |             [USquareNetTest.java](src/main/java/org/openvino/java/examples/selfie_segmentation/USquareNetTest.java)                                                                                          |
 
 
 ## 🔃 更新日志
